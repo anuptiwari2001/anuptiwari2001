@@ -47,7 +47,7 @@ I work at the intersection of process design and engineering automation—turnin
 ### [PID-Inspector](https://github.com/anuptiwari2001/PID-Inspector)
 A local P&ID quality inspector that reads structured drawing data and reports tags, connections, and consistency findings without requiring a paid API or database.
 
-### [PID-Consistency-Checker](https://github.com/anuptiwari2001/PID-Reviewer)
+### [PID-Reviewer](https://github.com/anuptiwari2001/PID-Reviewer)
 A rule-based checker for P&ID consistency, helping identify unconnected nozzles, incomplete lines, orphaned instruments, and project-rule violations.
 
 ### [Pid-Comparison](https://github.com/anuptiwari2001/Pid-Comparison)
