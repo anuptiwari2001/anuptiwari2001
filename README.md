@@ -44,20 +44,20 @@ I work at the intersection of process design and engineering automation—turnin
 
 ## Featured Projects
 
-### [PID-Inspector](https://github.com/anuptiwari2001/PID-Inspector)
-A local P&ID quality inspector that reads structured drawing data and reports tags, connections, and consistency findings without requiring a paid API or database.
+### [ Py_pid_lib](https://github.com/anuptiwari2001/ Py_pid_lib)
+Python library for parsing and analyzing Piping & Instrumentation Diagrams (P&IDs) with ISA, PIP, and ISO support.
 
 ### [PID-Reviewer](https://github.com/anuptiwari2001/PID-Reviewer)
 Local P&ID PDF reviewer that screens for design gaps and inconsistencies—relief, control loops, valve fail positions, isolation, and optional line-list/PFD checks.
+
+### [Hazop_App](https://github.com/anuptiwari2001/Hazop_App)
+A HAZOP review project for analyzing P&ID PDFs and generating risk findings, annotated outputs, and structured engineering review material.
 
 ### [Pid-Comparison](https://github.com/anuptiwari2001/Pid-Comparison)
 A vision-AI-assisted tool for comparing markup drawings with revised P&IDs and highlighting items that may not have been applied correctly.
 
 ### [pid-extraction-api](https://github.com/anuptiwari2001/pid-extraction-api)
 An API-focused project exploring structured extraction of engineering data from P&IDs using OCR/VLM workflows and rule-based logic.
-
-### [Hazop_App](https://github.com/anuptiwari2001/Hazop_App)
-A HAZOP review project for analyzing P&ID PDFs and generating risk findings, annotated outputs, and structured engineering review material.
 
 ## Current Focus
 
