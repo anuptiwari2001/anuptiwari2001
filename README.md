@@ -44,7 +44,7 @@ I work at the intersection of process design and engineering automation—turnin
 
 ## Featured Projects
 
-### [ Py_pid_lib](https://github.com/anuptiwari2001/ Py_pid_lib)
+### [Py_pid_lib](https://github.com/anuptiwari2001/Py_pid_lib)
 Python library for parsing and analyzing Piping & Instrumentation Diagrams (P&IDs) with ISA, PIP, and ISO support.
 
 ### [PID-Reviewer](https://github.com/anuptiwari2001/PID-Reviewer)
