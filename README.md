@@ -48,7 +48,7 @@ I work at the intersection of process design and engineering automation—turnin
 Python library for parsing and analyzing Piping & Instrumentation Diagrams (P&IDs) with ISA, PIP, and ISO support.
 
 ### [PID-Reviewer](https://github.com/anuptiwari2001/PID-Reviewer)
-Local P&ID PDF reviewer that screens for design gaps and inconsistencies—relief, control loops, valve fail positions, isolation, and optional line-list/PFD checks.
+Local P&ID PDF reviewer. Builds a connectivity graph of lines, equipment, instruments and off-page connectors to screen for routing, tagging, piping spec and safety gaps. Includes design review, optional line-list/PFD checks, and Excel reports.
 
 ### [Hazop_App](https://github.com/anuptiwari2001/Hazop_App)
 A HAZOP review project for analyzing P&ID PDFs and generating risk findings, annotated outputs, and structured engineering review material.
